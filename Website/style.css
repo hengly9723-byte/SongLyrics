@@ -1,0 +1,22 @@
+#p2{
+    text-shadow: 4px 4px 4px black;
+    background-color: rgb(108, 48, 48);
+    color: white;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+}
+#p1{
+    color:white;
+    text-shadow: 2px 2px 2px black;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+    
+}
+body{
+    background-color: rgb(179, 46, 46);
+}
+body{
+    text-align: center;
+    font-size-adjust: 1.5;
+}
+#p3{
+    width: 70vh;
+}
